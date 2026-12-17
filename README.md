@@ -1,8 +1,8 @@
 # 🚗 Car Sales Performance Dashboard (Tableau)
 
-![Car Sales Dashboard](CarSales.png)
+![Car Sales Dashboard](Car.png)
 
-🔗 **Live Interactive Dashboard:** [View on Tableau Public](YOUR_TABLEAU_PUBLIC_LINK_HERE)  
+ 
 🛠️ **Tools:** Tableau · Calculated Fields (LOD & YoY) · Interactive Filters · Custom Visuals  
 📅 **Coverage:** `1/2/2020` to `12/31/2021`
 
