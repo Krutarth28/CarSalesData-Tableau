@@ -2,7 +2,7 @@
 
 ![Car Sales Dashboard](Car.png)
 
-🔗 **Live Interactive Dashboard:** [View on Tableau Public]([YOUR_TABLEAU_PUBLIC_LINK_HERE] (https://public.tableau.com/views/CarSalesDashboard_17969998877320/Dashboard1?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link))  
+🔗 **Live Interactive Dashboard:** [View on Tableau Public]((https://public.tableau.com/views/CarSalesDashboard_17969998877320/Dashboard1?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link))  
 🛠️ **Tools:** Tableau · Calculated Fields (LOD & YoY) · Interactive Filters · Custom Visuals  
 📅 **Coverage:** `1/2/2020` to `12/31/2021`
 
